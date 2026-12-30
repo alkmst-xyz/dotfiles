@@ -12,15 +12,14 @@ fish_add_path $HOME/.local/bin/
 # disable greeting
 set -g fish_greeting
 
-# pnpm
-set -gx PNPM_HOME "$HOME/.local/share/pnpm"
-if not string match -q -- $PNPM_HOME $PATH
-    set -gx PATH "$PNPM_HOME" $PATH
-end
+# abbreviations
+abbr -a -- vim nvim
+abbr -a -- ll ls -la
 
-# bun
-set --export BUN_INSTALL "$HOME/.bun"
-set --export PATH $BUN_INSTALL/bin $PATH
+# set nvim as default editor
+set -gx EDITOR nvim
+
+# ==============================================================================
 
 # pyenv
 set -Ux PYENV_ROOT $HOME/.pyenv
@@ -31,20 +30,17 @@ pyenv init - | source
 fish_add_path $HOME/.local/go/bin
 fish_add_path $HOME/go/bin
 
-# asdf
-source ~/.asdf/asdf.fish
-
-# abbreviations
-abbr -a -- vim nvim
-abbr -a -- ll ls -la
-
-# set nvim as default editor
-set -gx EDITOR nvim
-
 # turso
 source $HOME/.turso/env.fish
 
+# zig
+fish_add_path $HOME/.local/zig
+
+# ==============================================================================
+
+# NOTE: Place at the end.
 # starship
 starship init fish | source
 
+# ==============================================================================
 # end

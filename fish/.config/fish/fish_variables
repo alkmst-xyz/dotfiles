@@ -1,5 +1,0 @@
-# This file contains fish universal variable definitions.
-# VERSION: 3.0
-SETUVAR --export PYENV_ROOT:/home/joseph/\x2epyenv
-SETUVAR __fish_initialized:4300
-SETUVAR fish_user_paths:/home/joseph/go/bin\x1e/home/joseph/\x2elocal/go/bin\x1e/home/joseph/\x2epyenv/bin\x1e/home/joseph/\x2elocal/bin\x1e/usr/bin
